@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Cyber Breach Scanner</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Share+Tech+Mono&display=swap');
+
+body {
+    margin: 0;
+    background: black;
+    color: #00ff9f;
+    font-family: 'Share Tech Mono', monospace;
+}
+
+/* glow background */
+body::before {
+    content: "";
+    position: fixed;
+    top: 0; left: 0;
+    width: 100%;
+    height: 100%;
+    background: radial-gradient(circle, rgba(0,255,150,0.12), black 70%);
+    animation: pulse 6s infinite;
+    z-index: -1;
+}
+
+@keyframes pulse {
+    0% {opacity: 0.4;}
+    50% {opacity: 0.7;}
+    100% {opacity: 0.4;}
+}
+
+header {
+    text-align: center;
+    padding: 20px;
+    border-bottom: 1px solid #00ff9f;
+}
+
+h1 {
+    text-shadow: 0 0 10px #00ff9f;
+    font-size: 22px;
+    letter-spacing: 2px;
+}
+
+.container {
+    width: 90%;
+    max-width: 900px;
+    margin: 20px auto;
+    border: 1px solid #00ff9f;
+    padding: 20px;
+    box-shadow: 0 0 20px #00ff9f;
+    background: rgba(0,0,0,0.6);
+}
+
+.section-title {
+    text-align: center;
+    margin: 10px 0;
+}
+
+/* button */
+button {
+    margin-top: 15px;
+    padding: 12px 20px;
+    background: transparent;
+    border: 1px solid #00ff9f;
+    color: #00ff9f;
+    cursor: pointer;
+    width: 100%;
+    font-size: 16px;
+}
+
+button:hover {
+    background: #00ff9f;
+    color: black;
+}
+
+/* result */
+.result {
+    margin-top: 15px;
+    color: #00ffaa;
+    white-space: pre-line;
+    text-align: center;
+}
+
+/* iframe form */
+iframe {
+    width: 100%;
+    height: 600px;
+    border: 1px solid #00ff9f;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>CYBER BREACH AWARENESS TERMINAL</h1>
+</header>
+
+<div class="container">
+
+    <h3 class="section-title">1. Identity Input Module</h3>
+
+    <!-- GOOGLE FORM FIRST -->
+    <iframe src="https://forms.gle/SM5LTei1LKSX12W18"></iframe>
+
+    <h3 class="section-title">2. Security Scan Module</h3>
+
+    <button onclick="runScan()">RUN SECURITY SCAN</button>
+
+    <div class="result" id="result"></div>
+
+</div>
+
+<script>
+function runScan() {
+    const r = document.getElementById("result");
+
+    r.innerHTML = `
+Initializing scan...
+Connecting to breach intelligence nodes...
+Analyzing digital footprint...
+
+✔ Scan Completed (Awareness Mode)
+
+⚠ Result:
+No real-time breach detection performed.
+This tool is for cybersecurity awareness only.
+`;
+}
+</script>
+
+</body>
+</html>
